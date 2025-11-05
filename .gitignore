@@ -3,6 +3,7 @@
 venv/
 env/
 
+*.cbm
 # Python cache
 __pycache__/
 *.pyc

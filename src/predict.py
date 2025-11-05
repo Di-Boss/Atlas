@@ -43,7 +43,7 @@ pathogen_encoding = get_target_encoding("pathogen_id")
 antibiotic_encoding = get_target_encoding("antibiotic_id")
 
 # -----------------------------
-# Column order and categorical features (from training)
+# Column order and categorical features
 # -----------------------------
 interaction_cols = ["cancer_pathogen", "antibiotic_pathogen"]
 features = [
