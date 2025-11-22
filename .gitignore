@@ -3,7 +3,7 @@
 venv/
 env/
 
-*.cbm
+
 # Python cache
 __pycache__/
 *.pyc
@@ -26,6 +26,9 @@ Thumbs.db
 *.log
 *.sqlite3
 *.db
+
+# Trained model files
+training.cbm
 
 # Uvicorn or build artifacts
 *.pid
